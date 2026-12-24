@@ -25,6 +25,7 @@ call minpac#add('tpope/vim-repeat')
 call minpac#add('tpope/vim-sensible')
 call minpac#add('tpope/vim-surround')
 call minpac#add('tpope/vim-unimpaired')
+call minpac#add('preservim/tagbar')
 
 " Load the plugins right now. (optional)
 "packloadall
