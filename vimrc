@@ -49,6 +49,14 @@ nnoremap <C-l> <C-w>l
 nnoremap <C-j> <C-w>j
 nnoremap <C-k> <C-w>k
 
+inoremap " ""<left>
+inoremap ' ''<left>
+inoremap ( ()<left>
+inoremap [ []<left>
+inoremap { {}<left>
+inoremap {<CR> {<CR>}<ESC>O
+inoremap {;<CR> {<CR>};<ESC>O
+
 nnoremap - :<C-u>Ex<CR>
 
 let g:fzf_tags_command = 'ctags -R --exclude=node_modules --exclude=.git --exclude=dist --exclude=build --exclude=.venv'
