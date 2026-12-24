@@ -15,6 +15,7 @@ call minpac#init()
 call minpac#add('k-takata/minpac', {'type': 'opt'})
 
 " Add other plugins here.
+call minpac#add('junegunn/fzf')
 call minpac#add('junegunn/fzf.vim')
 call minpac#add('airblade/vim-gitgutter')
 call minpac#add('tpope/vim-commentary')
@@ -39,6 +40,7 @@ set laststatus=2
 set mouse=a
 colorscheme catppuccin
 set jumpoptions+=stack
+set noswapfile
 
 set laststatus=2
 set showtabline=2
